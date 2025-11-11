@@ -1,0 +1,9 @@
+.btn,
+.btn:visited {
+  display: block;
+  font-size: 1.6rem;
+  border-radius: 3rem;
+  background-color: var(--color-white);
+  padding: .4rem;
+  border: .2rem solid var(--color-black);
+}

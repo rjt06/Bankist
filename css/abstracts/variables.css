@@ -1,0 +1,18 @@
+* {
+  --color-white: hsl(40, 50%, 95%);
+  --color-black: hsl(0, 0%, 20%);
+
+
+  --color-yellow-light: hsl(50, 100%, 70%);
+  --color-yellow-dark: hsl(40, 100%, 50%);
+
+  --color-green-light: hsl(120, 70%, 50%);
+  --color-green-dark: hsl(120, 50%, 45%);
+
+  --color-red-light: hsl(0, 100%, 70%);
+  --color-red-dark: hsl(0, 100%, 50%);
+
+
+  --color-grey-dark: hsl(0, 0%, 20%);
+  --color-grey-light: hsl(0, 0%, 80%);
+}

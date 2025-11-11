@@ -1,0 +1,29 @@
+@keyframes toTop {
+  0% {
+    transform: translate(-50%, 30%);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translate(-50%, -50%);
+  }
+}
+
+@keyframes toBottom {
+  0% {
+    transform: translate(-50%, 30%);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translate(-50%, -50%);
+  }
+}
+
+.to-top {
+  animation: toTop 2s ease;
+}
+
+.to-bottom {
+  animation: toBottom 2s ease;
+}

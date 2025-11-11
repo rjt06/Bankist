@@ -1,0 +1,110 @@
+.card {
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 2rem;
+  padding: 3rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.1),
+    0 -1rem 2rem rgba(0, 0, 0, 0.05);
+}
+
+.card:last-child {
+  margin: 0;
+}
+
+.card-transfer {
+  background-image: linear-gradient(to bottom right,
+      var(--color-yellow-light),
+      var(--color-yellow-dark));
+}
+
+.card-loan {
+  background-image: linear-gradient(to bottom right,
+      var(--color-green-light),
+      var(--color-green-dark));
+}
+
+.card-close-account {
+  background-image: linear-gradient(to bottom right,
+      var(--color-red-light),
+      var(--color-red-dark));
+}
+
+.card__inputs {
+  display: flex;
+}
+
+.card__inputs__box {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.card-input {
+  padding: .6rem;
+  width: 90%;
+  font-size: 1.6rem;
+  border-radius: .8rem;
+  outline: none;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.2);
+  box-shadow: .05rem .05rem .1rem rgba(255, 255, 255, 0.7),
+    inset .05rem .05rem .1rem rgba(255, 255, 255, 0.7);
+}
+
+.card-input-label {
+  padding: .6rem;
+  width: 70%;
+  font-size: 1.4rem;
+}
+
+.card__btn {
+  font-size: 1.2rem;
+  height: 3.2rem;
+  width: 8rem;
+  border-radius: 1rem;
+  border: none;
+  background-color: rgba(0, 0, 0, 0.05);
+  color: var(--color-white);
+  box-shadow: .05rem .05rem .1rem rgba(255, 255, 255, 0.7),
+    inset .05rem .05rem .1rem rgba(255, 255, 255, 0.7);
+}
+
+/* ---------------------- */
+
+.transaction-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.6rem;
+  border-bottom: .2rem solid rgba(128, 128, 128, 0.2);
+}
+
+.transaction-type-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.transaction-type {
+  display: inline-block;
+  text-transform: uppercase;
+  color: white;
+  font-weight: 600;
+  letter-spacing: .1rem;
+  border-radius: 5rem;
+  padding: .3rem .6rem .5rem .7rem;
+  /* background-image: linear-gradient(to bottom right,
+      var(--color-green-light),
+      var(--color-green-dark)); */
+}
+
+.transaction-time {
+  display: inline-block;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.transaction-amount {
+  font-size: 2rem;
+}

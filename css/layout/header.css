@@ -1,0 +1,30 @@
+.header {
+  width: 100%;
+  border-bottom: .2rem solid var(--color-grey-light);
+}
+
+.header__section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 6rem;
+}
+
+.header__greet-box {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.username {
+  color: blue;
+  text-transform: capitalize;
+}
+
+.header__logout-box {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.logout-btn {
+  padding: .4rem 1rem;
+}

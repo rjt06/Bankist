@@ -1,0 +1,21 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+  color: var(--color-black);
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  box-sizing: border-box;
+  max-width: 120rem;
+  width: 90%;
+  height: 100vh;
+  margin: 0 auto;
+  background-color: var(--color-white);
+}

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bankist</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+  <section class="section-login">
+    <div class="login  u-center-content">
+      <div class="u-center-text">
+        <h2 class="heading-secondary">Welcome to Your Bankist</h2>
+      </div>
+      <div class="input-box">
+        <input class="login-input input-username" type="text" id="username" placeholder="Username">
+      </div>
+      <div class="input-box">
+        <input class="login-input input-password" type="password" id="password" placeholder="Password">
+      </div>
+      <div>
+        <button class="btn login-btn">Login</button>
+        <span class="forget-span">Forgot Username / Password ?</span>
+      </div>
+    </div>
+    <div class="users u-hidden">
+      <div class="users__grid">
+        <span class="users__grid-1">username</span>
+        <span class="users__grid-2">pin</span>
+        <span>aman</span><span>113114</span>
+        <span>rikku</span><span>8081</span>
+        <span>amit</span><span>956993</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="home u-hidden">
+    <header class="header">
+      <section class="header__section">
+        <div class="header__greet-box">
+          <span>Good Day,</span>
+          <span class="username">Aman</span>
+          <span>!</span>
+        </div>
+        <div class="header__logout-box">
+          <button class="btn logout-btn">Log out</button>
+        </div>
+      </section>
+    </header>
+
+    <main class="main">
+
+      <section class="section-balance">
+        <div class="balance-details">
+          <div class="card current-balance-card">
+            <div>
+              <h2 class="heading-secondary">Current Balance</h2>
+              <div class="time-div">
+                <span class="time-span">As of</span>
+                <span class="current-date time-span">08/11/25</span>
+                <span class="time-span">,</span>
+                <span class="current-time time-span">08:52</span>
+              </div>
+            </div>
+            <div class="current-balance">25 952,59$</div>
+          </div>
+
+          <div class="card details-card">
+            <div class="details">
+              <span class="details__span">IN</span>
+              <div class="details__div details__div-in">27 035,20$</div>
+            </div>
+            <div class="details">
+              <span class="details__span">OUT</span>
+              <div class="details__div details__div-out">1082,61$</div>
+            </div>
+            <div class="details">
+              <span class="details__span">INTEREST (p.a.)</span>
+              <div class="details__div details__div-interest">323,46$</div>
+            </div>
+          </div>
+          <div class="u-center-text a">Designed and developed by Aman Singh 💕</div>
+        </div>
+      </section>
+
+      <section class="section-history">
+        <!-- Dynamically -->
+      </section>
+
+      <section class="section-cards">
+        <div class="card card-transfer">
+          <div>
+            <h3 class="heading-tertiary u-margin-bottom-very-small">Transfer money</h3>
+          </div>
+          <div class="card__inputs">
+            <div class="card__inputs__box">
+              <input class="card-input transfer-to" type="text" id="transfer-to">
+              <label class="card-input-label" for="transfer-to">Transfer to</label>
+            </div>
+            <div class="card__inputs__box">
+              <input class="card-input transfer-amount" type="text" id="transfer-amount">
+              <label class="card-input-label" for="transfer-amount">Amount</label>
+            </div>
+            <button class="btn card__btn transfer-btn">Send</button>
+          </div>
+        </div>
+
+        <div class="card card-loan">
+          <div>
+            <h3 class="heading-tertiary u-margin-bottom-very-small">Request loan</h3>
+          </div>
+          <div class="card__inputs">
+            <div class="card__inputs__box">
+              <input class="card-input loan-amount" type="text" id="loan-amount">
+              <label class="card-input-label" for="loan-amount">Amount</label>
+            </div>
+            <button class="btn card__btn request-loan-btn">Request</button>
+          </div>
+        </div>
+
+        <div class="card card-close-account">
+          <div>
+            <h3 class="heading-tertiary u-margin-bottom-very-small">Close account</h3>
+          </div>
+          <div class="card__inputs">
+            <div class="card__inputs__box">
+              <input class="card-input close-account-user" type="text" id="user">
+              <label class="card-input-label" for="user">Confirm user</label>
+            </div>
+            <div class="card__inputs__box">
+              <input class="card-input close-account-pin" type="text" id="pin">
+              <label class="card-input-label" for="pin">Confirm PIN</label>
+            </div>
+            <button class="btn card__btn close-account-btn">Close</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </section>
+
+
+  <script type="module" src="scripts/data.js"></script>
+  <script type="module" src="scripts/utils.js"></script>
+  <script type="module" src="scripts/login.js"></script>
+  <script type="module" src="scripts/user.js"></script>
+  <script type="module" src="scripts/time.js"></script>
+  <script type="module" src="scripts/script.js"></script>
+</body>
+
+</html>
